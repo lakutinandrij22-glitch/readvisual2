@@ -20,8 +20,8 @@ public class SkyRenderer {
         float dt = Math.min(0.1f, (now - last) / 1e9f);
         last = now;
 
-        float angle = world.getSkyAngle(tickDelta);                 // 0 = полдень, 0.5 = полночь
-        float dark = (1f - (float) Math.cos(angle * Math.PI * 2)) / 2f;
+        float dayTime = (world.getTimeOfDay() + tickDelta) % 24000f;   // 6000 = полдень, 18000 = полночь
+        float dark = (1f - (float) Math.cos((dayTime - 6000f) / 24000f * Math.PI * 2)) / 2f;
         float night = Math.max(0f, Math.min(1f, (dark - 0.55f) / 0.3f));
 
         List<SkyGeometry.Quad> quads = SkyGeometry.build(night, now / 1e9f, dt);
