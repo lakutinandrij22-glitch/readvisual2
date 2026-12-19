@@ -2,7 +2,6 @@ package readvisual;
 
 import net.fabricmc.loader.api.FabricLoader;
 import readvisual.module.*;
-import readvisual.module.Module;
 
 import java.io.IOException;
 import java.nio.file.Files;
