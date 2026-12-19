@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "readvisual",
+  "version": "${version}",
+  "name": "ReadVisual",
+  "description": "Visual modules: Custom Sky",
+  "environment": "client",
+  "entrypoints": { "client": ["readvisual.ReadVisualClient"] },
+  "mixins": ["readvisual.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.11", "fabric-api": "*" }
+}
