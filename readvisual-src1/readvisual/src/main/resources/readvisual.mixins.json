@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "readvisual.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["WorldRendererMixin", "HeldItemRendererMixin", "MinecraftClientMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
